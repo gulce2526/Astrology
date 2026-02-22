@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOONlogist</title>
+  <link rel="stylesheet" href="./index.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+</head>
+
+<body style="margin: 0">
+  <header class="header-01">
+    <div class="a-item">
+      <img class="a-item-01" src="../images/astrolojiLogo.jpeg" alt="" />
+      <div class="a-item-02">
+        <a class="a-item-02-A" href="./index.html">HOME </a>
+        <a class="a-item-02-A" href="./signs.html">SIGNS</a>
+        <a class="a-item-02-A" href="./aboutUs.html">ABOUT US</a>
+        <a class="a-item-02-A" href="./contect.html">CONTACT US</a>
+        <a class="a-item-02-A" href="./help.html">HELP</a>
+        <a class="a-item-02-A" href="./faq.html">FAQ</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-01">
+    <div class="b-item-01">
+      <div class="calculate">
+        <h1>Zodiac Sign Calculator</h1>
+        <p>Enter your date of birth to find out your zodiac sign!</p>
+
+        <div class="form-container">
+          <label for="day">Day: </label>
+          <input type="number" id="day" min="1" max="31" placeholder="1-31"><br>
+          <label for="month">Month: </label>
+          <input type="number" id="month" min="1" max="12" placeholder="1-12"><br>
+          <button onclick="calculateZodiac()">Find My Zodiac Sign</button>
+        </div>
+
+        <h6 id="result"></h6>
+      </div>
+      <h2>Welcome to Moonlogist!</h2>
+      <div class="container">
+        <p class="cont-01">
+          Discover the secrets of your Sun, Moon, and Rising signs to gain
+          deeper insight into your unique personality and life path. The Sun
+          sign represents your core identity, highlighting your strengths,
+          aspirations, and the essence of who you are. The Moon sign reveals
+          your emotional world, showcasing how you process feelings, react to
+          situations, and nurture yourself and others. The Rising sign, often
+          called the Ascendant, is the lens through which the world perceives
+          you, shaping your outward demeanor and first impressions. By
+          exploring your Birth Chart—a detailed map of the sky at the exact
+          moment and location of your birth—you can uncover how the alignment
+          of celestial bodies influences your relationships, career, and
+          personal growth. Whether you're a seasoned astrology enthusiast or a
+          curious newcomer, understanding these key elements will open a
+          window into self-discovery and cosmic harmony. Dive into the
+          fascinating world of astrology and see how the stars guide your
+          journey!
+        </p>
+        <img class="cont-02" class="b-item-02-A" src="./images/astroloji1.jpeg" alt="" />
+      </div>
+
+      <h2>About Astrology</h2>
+      <div class="container">
+        <p class="cont-01">
+          Astrology is the ancient practice of studying the movements and
+          positions of celestial bodies, such as planets and stars, and
+          understanding their influence on human behavior, emotions, and life
+          events. It serves as a cosmic map, helping us connect the universe's
+          patterns with our own personal journeys. Central to astrology are
+          the Sun, Moon, and Rising signs, often referred to as the "big
+          three." Your Sun sign reflects your core personality, desires, and
+          essence—the foundation of who you are. The Moon sign delves into
+          your inner emotional landscape, revealing how you process feelings,
+          your intuition, and what brings you comfort. Meanwhile, the Rising
+          sign, or Ascendant, represents the image you project to the world
+          and how others perceive you. Together, these signs create a holistic
+          view of your character and life path, offering valuable insights
+          into your strengths, challenges, and opportunities. Exploring
+          astrology allows you to align with the universe's energy and better
+          understand yourself and your connection to the cosmos.
+        </p>
+        <img class="cont-02" class="b-item-02-A" src="./images/astroloji2.jpeg" alt="" />
+      </div>
+    </div>
+  </section>
+  <script src="./index.js"></script>
+</body>
+
+</html>

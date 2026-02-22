@@ -1,0 +1,210 @@
+.header-01 {
+    background-color: #0A0A0A;
+    height: 85px;
+}
+
+img {
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.a-item {
+    display: flex;
+}
+
+.a-item-01 {
+    width: 150px;
+}
+
+.a-item-02 {
+    align-items: center;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+.a-item-02-A {
+    color: #FBFBFB;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.section-01 {
+    height: 100%;
+    background-image: url('../images/art-backg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+.b-item-01 {
+    height: 100%;
+    background-color: #0A0A0A;
+    margin: 0 300px;
+    padding: 30px;
+}
+
+.calculate {
+    border: 3px solid #001E44;
+    border-radius: 20px;
+    padding: 20px;
+    color: white;
+}
+
+h5 {
+    color: white;
+}
+
+h6 {
+    font-size: 20px;
+}
+
+button {
+    cursor: pointer;
+    border: 3px solid #001E44;
+    border-radius: 10px;
+    width: 170px;
+    color: white;
+    background-color: black;
+}
+
+.form-container {
+    display: flex;
+    margin: 20px 20px;
+}
+
+input {
+    margin-right: 30px;
+    background-color: white;
+    border: 4px solid #001E44;
+    text-align: center;
+    border-radius: 20px;
+}
+
+p {
+    color: white;
+    margin: 0;
+}
+
+.b-item-02 {}
+
+.b-item-02-A {
+    width: 500px;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    margin: 60px 0;
+}
+
+.cont-01 {
+    line-height: 22px;
+    padding: 0 34px;
+}
+
+.cont-02 {
+    width: 500px;
+}
+
+
+.page {
+    line-height: 30px;
+    padding: 0 34px;
+}
+
+h3 {
+    font-size: 25px;
+    line-height: 40px;
+    margin-top: 70px;
+    color: white;
+    text-align: start;
+}
+
+.page2 {
+    line-height: 30px;
+}
+
+.section-02 {}
+
+.c-wrapper {
+    margin: 0 50px;
+}
+
+.section-02 .c-wrapper h4 {
+    margin-bottom: 25px;
+    color: transparent;
+    -webkit-text-stroke: 1px #ebebeb;
+    transition: color 0.5s;
+    letter-spacing: -0.39px;
+    font-size: 27px;
+    font-weight: 900;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s, color 0.3s;
+    position: relative;
+}
+
+.section-02 .c-wrapper h4 span {
+    font-size: 10px;
+    position: absolute;
+    left: -30px;
+    top: 8px;
+    font-weight: 600;
+    font-family: "Mont";
+    color: transparent;
+    -webkit-text-stroke: 1px #ebebeb;
+    line-height: 1;
+}
+
+.section-02 .c-wrapper h4:hover {
+    transform: translateX(26px);
+    color: #ffffff;
+}
+
+.section-02 .c-wrapper .title-1:hover~.text-container .des-1,
+.section-02 .c-wrapper .title-2:hover~.text-container .des-2,
+.section-02 .c-wrapper .title-3:hover~.text-container .des-3,
+.section-02 .c-wrapper .title-4:hover~.text-container .des-4,
+.section-02 .c-wrapper .title-5:hover~.text-container .des-5,
+.section-02 .c-wrapper .title-6:hover~.text-container .des-6,
+.section-02 .c-wrapper .title-7:hover~.text-container .des-7,
+.section-02 .c-wrapper .title-8:hover~.text-container .des-8,
+.section-02 .c-wrapper .title-9:hover~.text-container .des-9,
+.section-02 .c-wrapper .title-10:hover~.text-container .des-10,
+.section-02 .c-wrapper .title-11:hover~.text-container .des-11,
+.section-02 .c-wrapper .title-12:hover~.text-container .des-12 {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.section-02 .c-wrapper .text-container {
+    position: absolute;
+    top: 0;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.section-02 .c-wrapper .text-container p {
+    font-size: 30px;
+    position: fixed;
+    width: 550px;
+    height: 550px;
+    left: calc(50% - 0px);
+    top: calc(50% - 260px);
+    overflow: hidden;
+    -o-object-fit: cover;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.5s;
+    transform: scale(1.2);
+}
